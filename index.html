@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>飞机大战</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas"></canvas>
+    <div id="ui-overlay">
+      <div id="hud">
+        <span id="score-label">得分: <strong id="score">0</strong></span>
+        <span id="lives-label">生命: <strong id="lives">3</strong></span>
+        <span id="level-label">关卡: <strong id="level">1</strong></span>
+      </div>
+      <div id="start-screen" class="screen">
+        <h1>✈ 飞机大战</h1>
+        <p>方向键 / WASD 移动 · 空格 射击</p>
+        <p class="hint">消灭敌机，尽可能获得高分！</p>
+        <button id="start-btn">开始游戏</button>
+      </div>
+      <div id="game-over-screen" class="screen hidden">
+        <h1>游戏结束</h1>
+        <p>最终得分: <strong id="final-score">0</strong></p>
+        <button id="restart-btn">再来一局</button>
+      </div>
+      <div id="pause-screen" class="screen hidden">
+        <h1>暂停</h1>
+        <p>按 P 继续游戏</p>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>

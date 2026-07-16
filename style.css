@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0a0a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  overflow: hidden;
+}
+
+#game-container {
+  position: relative;
+  box-shadow: 0 0 60px rgba(0, 150, 255, 0.3);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+#game-canvas {
+  display: block;
+  background: #0d1117;
+  cursor: none;
+}
+
+#ui-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+#hud {
+  position: absolute;
+  top: 12px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-around;
+  padding: 0 20px;
+  color: #fff;
+  font-size: 16px;
+  text-shadow: 0 0 8px rgba(0, 200, 255, 0.8);
+  z-index: 10;
+}
+
+#hud strong {
+  color: #00e5ff;
+  font-size: 20px;
+}
+
+.screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(4px);
+  pointer-events: all;
+  z-index: 20;
+}
+
+.screen.hidden {
+  display: none;
+}
+
+.screen h1 {
+  font-size: 48px;
+  color: #fff;
+  text-shadow: 0 0 20px rgba(0, 200, 255, 0.9);
+  margin-bottom: 16px;
+  letter-spacing: 4px;
+}
+
+.screen p {
+  color: #aaa;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.screen .hint {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+.screen button {
+  padding: 14px 48px;
+  font-size: 18px;
+  background: linear-gradient(135deg, #0066ff, #00ccff);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  letter-spacing: 2px;
+  transition: transform 0.15s, box-shadow 0.15s;
+  box-shadow: 0 4px 20px rgba(0, 150, 255, 0.5);
+}
+
+.screen button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 30px rgba(0, 200, 255, 0.7);
+}
+
+.screen button:active {
+  transform: scale(0.98);
+}
