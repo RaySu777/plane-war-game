@@ -12,7 +12,7 @@
 
 ## 在线游玩
 
-游戏通过 GitHub Pages 部署，打开仓库 Settings → Pages 即可查看在线地址。
+🎮 [https://raysu777.github.io/plane-war-game/](https://raysu777.github.io/plane-war-game/)
 
 ## 本地运行
 
